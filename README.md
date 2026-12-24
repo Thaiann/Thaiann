@@ -26,5 +26,5 @@ Trabalho há 8 anos com suporte a sistemas de gestão acadêmica, do atendimento
 
 ## 📊 Estatísticas
 
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=Thaiann&show_icons=true&locale=pt-br&hide_border=true)
+![Estatísticas](https://github-readme-stats.vercel.app/api?username=Thaiann&show_icons=true&locale=pt-br&hide_border=true&hide_rank=true)
 ![Sequência](https://streak-stats.demolab.com/?user=Thaiann&locale=pt_BR&hide_border=true)
